@@ -20,15 +20,14 @@ fn main() {
     // Turn that into a string with any invalid characters placeholdered
     let raw = String::from_utf8_lossy(&output.stdout);
 
-    // YOUR TURN:
-    // 1. Chop `raw` (with extra spaces/newlines trimmed off) at every `|`
-    //    and put the pieces into a strict text list (`Vec<&str>`) called `parts`
+    // This chops `raw` (with extra spaces/newlines trimmed off) at every `|`
+    // and puts the pieces into a strict string list (`Vec<&str>`) called `parts`
     let music_info: Vec<&str> = raw.trim().split('|').collect();
 
 
 
-    // 2. Pack `parts[0]`, `parts[1]`, and `parts[2]` into a new `Track` box called `track`
-    //    (turn each piece into a permanent `String`, and strip `"file://"` off the front of `parts[2]`)
+    // Use the struct created on line 5 to create a new variable called 'track'
+    // and fill it with the information playerctl returned.
     let track = Track {
         title: music_info[0].to_string(),
         artist: music_info[1].to_string(),
@@ -39,8 +38,10 @@ fn main() {
    // Use kitten icat to grab and display the album art in the terminal.
    let img_output = Command::new("kitten")
    .args(["icat", &track.art_path])
-   .output()
+   .status()
    .expect("failed to run kitten");
 
     // 4. Print `track.title` and `track.artist` underneath using `println!`
+    println!("{} - {}", track.title, track.artist);
+
 }
