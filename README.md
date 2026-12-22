@@ -5,7 +5,7 @@ a Wayland/Linux media widget that runs completely in the terminal.
 ## features and roadmap
 
 - [X] basic MPRIS media recognition
-- [ ] live media tracking
+- [X] live media tracking
 - [X] rendering of media album cover through kitten icat
 - [ ] ASCII progress bar
 
