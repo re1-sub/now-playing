@@ -1,15 +1,15 @@
-# now-playing
+# now-playing 🎵️
 
 a Wayland/Linux media widget that runs completely in the terminal.
 
-## features and roadmap
+## features and roadmap 🗺️
 
 - [X] basic MPRIS media recognition
 - [X] live media tracking
 - [X] rendering of media album cover through kitten icat
 - [ ] ASCII progress bar
 
-### potential features  
+### potential features  💡
 
 - [ ] communication with easyeffects for sound profiles
 - [ ] ASCII translation of images to tailor now-playing to a wider range of terminals
